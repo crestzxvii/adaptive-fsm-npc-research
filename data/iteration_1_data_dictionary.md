@@ -46,7 +46,12 @@ Files: iteration_1_anonymized.csv (raw response) and iteration_1_scored.csv (rev
 All questionnaire values are unchanged from the source workbook. Observed values for Q01–Q31 are 1–7; observed values for Q32 are 5–10. These are observed ranges, not independently verified instrument scale endpoints. No reverse scoring, normalization, imputation, or computed scores have been applied to the raw anonymized file. No questionnaire values are missing. Scoring and analysis inclusion rules should be checked against the manuscript and analysis protocol.
 
 **Reverse scoring**
-Q06, Q08, Q09, Q10 and Q18 were reverse-scored in the original analysis. In iteration_1_scored.csv, these five items are transformed using 8 - raw response on the 1–7 scale. All other fields, including Q32, remain unchanged. Both files use the same participant identifiers and row order. Do not reverse-score the scored file again. No composite scores or normalization have been applied. The original treatment of Q32 in composite scoring and the analysis inclusion rules remain to be confirmed.
-
+Q06, Q08, Q09, Q10 and Q18 were reverse-scored in the original analysis. In iteration_1_scored.csv, these five items are transformed using 8 - raw response on the 1–7 scale. All other fields, including Q32, remain unchanged. Both files use the same participant identifiers and row order. Do not reverse-score the scored file again. No composite scores or normalization have been applied.
 **Privacy transformations**
 Original timestamps and validation codes were removed. Age was generalized and rows were shuffled; new identifiers are not the original validation codes. No linkage key is included. The dataset contains individual response patterns; disclosure risk is not eliminated. Release requires confirmation that public sharing is within consent and applicable ethics approval.
+
+### IEQ Composite Scoring
+
+- Q01–Q31 are used to calculate the IEQ composite score.
+- Q06, Q08, Q09, Q10, and Q18 are reverse-scored using 8 minus the original response.
+- Q32 is treated as a separate overall immersion rating and is excluded from the IEQ composite score.
