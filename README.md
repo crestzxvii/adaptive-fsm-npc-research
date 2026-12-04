@@ -24,10 +24,9 @@ The AffinityManager manages affinity values and supports adaptive emotional resp
 
 The repository is being prepared to include:
 
-- AffinityManager source code
-- Supporting technical documentation
-- Anonymized research data, where permitted
-- Data descriptions and variable definitions
+- 'scripts/': AffinityManager and GameState implementation.
+- 'documentation/': Technical implementation notes and affinity scoring rules.
+- 'data/': Anonymized questionnaire responses, scoring documentation, and matched Iteration 2 gameplay session logs.
 
 ## Research Evaluation
 
@@ -35,7 +34,7 @@ The study was conducted through two iterative design and evaluation cycles to in
 
 ## Data Availability and Ethics
 
-Research data will be shared where permitted by participant consent, research ethics requirements, and institutional policies. Personally identifiable participant information will not be publicly disclosed.
+The shared datasets contain anonymized quantitative questionnaire responses and gameplay session logs from the evaluated participants. Full qualitative responses and unmatched gameplay sessions are not included in the public repository. 
 
 ## Manuscript Status
 
