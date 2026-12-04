@@ -2,39 +2,48 @@
 
 ## Overview
 
-This repository is intended to provide supporting source code and research data for the manuscript:
+This repository provides supporting source code and research data for the manuscript:
 
 **Iterative evaluation of adaptive finite state machine non-player characters for player immersion**
 
-This study investigates adaptive non-player (NPC) behavior in a university-life role-playing game developed using the Godot Engine.
+The study investigates adaptive NPC behavior in a university-life role-playing game developed using Godot 4.
 
-## Adaptive Finite State Machine
+## Repository Structure
 
-The proposed approach uses an affinity-based mechanism to control NPC emotional state transitions based on accumulated player interactions.
+### scripts/
+- AffinityManager.gd: Shared adaptive FSM implementation.
+- iteration_1/GameState.gd: Randomized adaptive and control conditions.
+- iteration_2/GameState.gd: Adaptive-only evaluation configuration.
 
-The NPC emotional states are:
+### documentation/
+- implementation_notes.md: Technical implementation and dependencies.
+- affinity_rules.md: Affinity scoring and interaction rules.
 
-- Friendly
-- Neutral
-- Annoyed
+### data/
+- Iteration 1 anonymized questionnaire responses.
+- Iteration 1 reverse-scored responses.
+- Iteration 2 anonymized questionnaire responses.
+- Iteration 2 matched gameplay session logs.
+- Data dictionaries and scoring documentation.
 
-The AffinityManager manages affinity values and supports adaptive emotional responses based on player interaction history.
+## Research Design
 
-## Repository Contents
+The study employed a design-based research approach involving two evaluation iterations:
 
-The repository is being prepared to include:
-
-- 'scripts/': AffinityManager and GameState implementation.
-- 'documentation/': Technical implementation notes and affinity scoring rules.
-- 'data/': Anonymized questionnaire responses, scoring documentation, and matched Iteration 2 gameplay session logs.
-
-## Research Evaluation
-
-The study was conducted through two iterative design and evaluation cycles to investigate adaptive NPC behavior and player experience.
+- Iteration 1: Comparative evaluation involving 24 participants.
+- Iteration 2: Exploratory adaptive-only evaluation involving 12 participants.
 
 ## Data Availability and Ethics
 
-The shared datasets contain anonymized quantitative questionnaire responses and gameplay session logs from the evaluated participants. Full qualitative responses and unmatched gameplay sessions are not included in the public repository. 
+The shared datasets contain anonymized quantitative questionnaire responses and matched gameplay session logs.
+
+Original validation codes and identifying timestamps have been removed.
+
+Full qualitative responses and unmatched gameplay sessions are not included in this repository.
+
+## Implementation Scope
+
+The source code documents the core adaptive FSM mechanism and experimental configurations. It is provided as supporting research material rather than a standalone executable Godot project.
 
 ## Manuscript Status
 
